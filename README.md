@@ -23,3 +23,6 @@ The renderer uses a point-cloud based approach to create thousands of individual
 - Tkinter
 
 This project showcases how classic 3D graphics concepts such as transformations, lighting, projection, and animation can be implemented from scratch using only Python and numerical computation libraries.
+
+## Demonstration
+   https://github.com/user-attachments/assets/ad381557-059f-4647-82ef-beffa7b699ec
